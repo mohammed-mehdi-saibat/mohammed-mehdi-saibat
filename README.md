@@ -177,7 +177,7 @@ A structured, AI-assisted learning reference covering classical machine learning
 
 <div align="center">
 
-### Build it. Understand it. Test it. Improve it.
+### Think deeply. Build deliberately. Improve continuously.
 
 *Continuously learning. Continuously building.*
 
