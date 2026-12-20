@@ -1,13 +1,9 @@
-
 <div align="center">
 
 # Mohammed Mehdi Saibat
 
-**Software Developer | Python, Backend Engineering, Data & Applied AI**
-
-Building reliable software, thoughtful APIs, and practical data-driven applications.
-
-Based in Morocco · Learning at **YouCode** · **ServiceNow Certified System Administrator (CSA)**
+**AI Developer & Full-Stack Developer**  
+Safi, Morocco · Studying at **YouCode**
 
 [Portfolio](https://mehdi-saibat.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohammedmehdisaibat/) · [Email](mailto:mohammedmehdisaibat@gmail.com)
 
@@ -15,170 +11,55 @@ Based in Morocco · Learning at **YouCode** · **ServiceNow Certified System Adm
 
 ---
 
-### 👨‍💻 About Me
+## About me
 
-I'm a software developer strengthening my foundations in **software engineering, backend systems, and applied AI**.
+I build AI applications and full-stack web products. I work mostly in Python, PHP, JavaScript, and TypeScript, moving between model experiments, database design, REST APIs, and user interfaces.
 
-My experience spans web applications, REST APIs, relational databases, machine-learning workflows, and data pipelines.
+I especially enjoy projects where those skills meet. For [Relay Desk](https://github.com/mohammed-mehdi-saibat/client-service-chatbot), I compared ways to fine-tune a language model and built a chat interface that streams its replies. For [EasyColoc](https://github.com/mohammed-mehdi-saibat/easycoloc), I worked through a different kind of problem — how to keep shared expenses and outstanding balances clear when roommates move out.
 
-I care about understanding how systems work end to end: from the problem and data model to the API, tests, deployment, and the people using the product.
+## Skills & tools
 
-I'm especially interested in building AI-enabled software that is useful, measurable, and maintainable.
-
-**Current focus:** Deepening my Python/backend engineering skills, learning Azure through a data/ML pipeline, and exploring RAG for real application use cases.
-
-I'm interested in junior software, backend, and data-oriented engineering opportunities.
-
----
-
-### 🛠️ Tech Stack
-
-| Area | Technologies |
+| Area | What I work with |
 | --- | --- |
-| **Languages** | Python, JavaScript, PHP, SQL |
-| **Backend & APIs** | Laravel, FastAPI, REST APIs, Postman |
-| **Frontend** | React, HTML, CSS, Tailwind CSS |
-| **Data & ML** | Pandas, NumPy, scikit-learn, XGBoost, TensorFlow/Keras, MLflow |
-| **Data Engineering** | PostgreSQL, MySQL, Apache Airflow, ETL workflows |
-| **Engineering Tools** | Git, GitHub, Docker, Linux, Jupyter, Streamlit |
-| **Currently Learning** | Azure, backend engineering practices, RAG |
+| **Languages** | Python, PHP, JavaScript, TypeScript, SQL |
+| **Frontend** | React, HTML, CSS, Tailwind CSS, Vite, responsive layouts, keyboard accessibility |
+| **Backend** | Laravel, FastAPI, REST API design, authentication, relational data modeling |
+| **Databases & data engineering** | PostgreSQL, MySQL, pandas, NumPy, ETL pipelines, Apache Airflow, Azure Data Factory |
+| **Machine learning** | scikit-learn, XGBoost, feature engineering, classification, regression, time series, model evaluation |
+| **Deep learning & computer vision** | PyTorch, TensorFlow, Keras, CNNs, InceptionV3, YOLOv8, image classification, object detection |
+| **NLP & language models** | Word2Vec, recurrent networks, LSTMs, Qwen, LoRA and QLoRA fine-tuning, vLLM |
+| **Cloud & MLOps** | Azure Machine Learning, MLflow, experiment tracking, model registration, Docker |
+| **Development & testing** | Git, GitHub, Linux, Postman, Playwright, Jupyter, Streamlit |
 
----
+## Selected projects
 
-### 🚀 Featured Projects
+### AI & data engineering
 
-#### 📌 Kyou — Today
+| Project | What I built |
+| --- | --- |
+| [Relay Desk](https://github.com/mohammed-mehdi-saibat/client-service-chatbot) | A customer support chatbot with streaming replies. I compared base Qwen2.5, LoRA, and QLoRA on 2,687 held-out requests. |
+| [Brain MRI](https://github.com/mohammed-mehdi-saibat/tumor_type_loc_detection) | A research prototype with separate FastAPI endpoints for scan classification and tumor localization, plus a Streamlit interface. |
+| [Écho](https://github.com/mohammed-mehdi-saibat/nlp-emotion-detection) | An emotion classification project with [@ayouberrak2](https://github.com/ayouberrak2). I implemented the shared training protocol, SimpleRNN baseline, and Skip-Gram experiments. |
+| [Power Forecast](https://github.com/mohammed-mehdi-saibat/azure-time-series-forecasting) | An Azure pipeline that ingests hourly electricity data, derives calendar features, and trains and registers a demand estimation model. |
 
-A minimalist, Japanese-inspired task management application built with React.
+### Full-stack & frontend development
 
-**Features:**
-- Task creation, editing, completion, and deletion.
-- Persistent local state.
-- Drag-and-drop task reordering.
-- Light and dark themes.
-- Keyboard accessibility.
-- Responsive design and automated tests.
+| Project | What I built |
+| --- | --- |
+| [EasyColoc](https://github.com/mohammed-mehdi-saibat/easycoloc) | A Laravel and MySQL application for roommate invitations, expense sharing, and settling balances. |
+| [BookBus](https://github.com/mohammed-mehdi-saibat/bookbus) | A bus reservation platform that connects route planning, schedules, fleet management, and passenger bookings. |
+| [CommonGround](https://github.com/mohammed-mehdi-saibat/CommonGround) | A hostel management application for dorms, bed availability, guest bookings, and payments. |
+| [Kyou — Today](https://github.com/mohammed-mehdi-saibat/kyou) | A minimalist React task manager with drag-and-drop ordering, keyboard controls, local persistence, and light and dark themes. |
 
-**Tech:** React, JavaScript, Vite, CSS.
+## Learning & certifications
 
-🔗 [View Repository](https://github.com/mohammed-mehdi-saibat/kyou)
+I’m exploring retrieval-augmented generation (RAG) and improving how I test and deploy applications with CI/CD. I also maintain a [Machine Learning Handbook](https://github.com/mohammed-mehdi-saibat/ML-Handbook) with explanations, exercises, and case studies.
 
-#### 🧠 Student Mental Health Risk Prediction
+- ServiceNow Certified System Administrator (CSA)
+- ServiceNow CMDB Micro-Certification
 
-An end-to-end educational machine-learning project exploring factors associated with student mental health risk.
+## Get in touch
 
-**Features:**
-- Exploratory Data Analysis (EDA).
-- Data preprocessing and feature engineering.
-- Classification and model evaluation.
-- Hyperparameter optimization.
-- Apache Airflow orchestration.
-- Streamlit dashboard.
+I’m interested in junior roles and collaborations in **AI engineering, full-stack development, backend engineering, and data engineering**.
 
-**Tech:** Python, scikit-learn, Pandas, Airflow, Streamlit.
-
-> Educational project only. Not intended for clinical diagnosis or decision-making.
-
-🔗 [View Repository](https://github.com/mohammed-mehdi-saibat/students-mental-state-predictor)
-
-#### 🔬 Brain Tumor Scan AI
-
-An educational computer-vision project for classifying brain MRI images using deep learning.
-
-**Features:**
-- Image preprocessing.
-- CNN model architecture.
-- Training and evaluation.
-- CLI-based inference.
-- Streamlit interface.
-
-**Tech:** Python, TensorFlow, Keras, Streamlit.
-
-> Research and educational use only. Not a medical diagnostic tool.
-
-🔗 [View Repository](https://github.com/mohammed-mehdi-saibat/Brain-Tumor-Scan-AI)
-
-#### ⚙️ GourmetLibrary API
-
-A REST API for managing a culinary library with authentication and role-based access control.
-
-**Features:**
-- Laravel Sanctum authentication.
-- Role-based permissions.
-- Book and category management.
-- Search and filtering.
-- Postman API documentation.
-
-**Tech:** PHP, Laravel, MySQL, Postman.
-
-🔗 [View Repository](https://github.com/mohammed-mehdi-saibat/gourmetlibrary)
-
-#### 📘 Machine Learning Handbook
-
-A structured, AI-assisted learning reference covering classical machine learning fundamentals and practical workflows.
-
-**Includes:**
-- 54 chapters.
-- 52 exercises with solutions.
-- 4 practical case studies.
-- Model evaluation and optimization.
-- Data preprocessing and ML pipelines.
-
-🔗 [View Repository](https://github.com/mohammed-mehdi-saibat/ML-Handbook)
-
----
-
-### 📂 Additional Projects
-
-- 🌦️ [Weather Risk Pipeline](https://github.com/mohammed-mehdi-saibat/weather-risk) — Data engineering and ETL.
-- 📊 [Customer Churn Prediction](https://github.com/mohammed-mehdi-saibat/client-churn-prediction) — Classification and customer analytics.
-- 🚗 [Car Price Predictor](https://github.com/mohammed-mehdi-saibat/Car-Price-Predictor) — Machine-learning regression.
-
----
-
-### 🎓 Certifications
-
-- **ServiceNow Certified System Administrator (CSA)**
-- **ServiceNow CMDB Micro-Certification**
-
----
-
-### 🎯 Currently Focused On
-
-- Strengthening Python, SQL, and backend engineering.
-- Building reliable REST APIs and database-driven applications.
-- Improving testing, CI/CD, Docker, and deployment skills.
-- Developing end-to-end data and ML pipelines.
-- Learning Microsoft Azure.
-- Exploring LLM applications and Retrieval-Augmented Generation (RAG).
-- Writing clean, maintainable, and well-documented code.
-
----
-
-### 💡 Engineering Philosophy
-
-- Understand the problem before writing the solution.
-- Prefer clarity and simplicity over unnecessary complexity.
-- Build projects that solve meaningful problems.
-- Test, measure, and improve continuously.
-- Use AI as an engineering assistant, not a replacement for understanding.
-- Stay curious and never stop learning.
-
----
-
-### 📫 Connect With Me
-
-- 🌐 **Portfolio:** [mehdi-saibat.vercel.app](https://mehdi-saibat.vercel.app/)
-- 💼 **LinkedIn:** [Mohammed Mehdi Saibat](https://www.linkedin.com/in/mohammedmehdisaibat/)
-- 💻 **GitHub:** [mohammed-mehdi-saibat](https://github.com/mohammed-mehdi-saibat)
-- 📧 **Email:** [mohammedmehdisaibat@gmail.com](mailto:mohammedmehdisaibat@gmail.com)
-
----
-
-<div align="center">
-
-### Think deeply. Build deliberately. Improve continuously.
-
-*Continuously learning. Continuously building.*
-
-</div>
+[Email me](mailto:mohammedmehdisaibat@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/mohammedmehdisaibat/)
