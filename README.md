@@ -3,7 +3,7 @@
 ### AI Developer · Backend Builder · Phoenix in Progress
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d0d,50:7f1d1d,100:f97316&height=220&section=header&text=RISE%20FROM%20THE%20ASHES&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Build.%20Learn.%20Evolve.&descAlignY=60&descSize=18" alt="Phoenix banner" />
+  <img src="https://images.unsplash.com/photo-1625082688687-e4b9d610652f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Phoenix banner" />
 </p>
 
 <p align="center">
